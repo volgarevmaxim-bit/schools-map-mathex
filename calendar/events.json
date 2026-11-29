@@ -435,14 +435,14 @@
   },
   {
    "school": "Летово",
-   "title": "День открытых дверей «Летово» 13 декабря и приём заявок",
+   "title": "День открытых дверей «Летово» 13 декабря",
    "grades": null,
    "deadline": "2026-12-13",
-   "action": "Зарегистрироваться на День открытых дверей 13 декабря",
-   "url": "https://t.me/letovonews/3056",
-   "posted": "2026-11-23",
+   "action": "Посетить ДОД 13 декабря",
+   "url": "https://t.me/letovonews/3070",
+   "posted": "2026-11-29",
    "channel": "letovonews",
-   "msg_id": 3056,
+   "msg_id": 3070,
    "subtype": "open_house",
    "format": "offline",
    "direction": null,
@@ -452,7 +452,7 @@
    "start_date": "2026-12-13",
    "age": null,
    "group": "later",
-   "age_days": 6,
+   "age_days": 0,
    "age_display": "возраст не указан"
   },
   {
