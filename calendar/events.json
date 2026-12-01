@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-01",
- "count_dated": 26,
+ "count_dated": 27,
  "count_undated": 80,
  "dated": [
   {
@@ -94,6 +94,28 @@
    "age": null,
    "group": "tomorrow",
    "age_days": 8,
+   "age_display": "возраст не указан"
+  },
+  {
+   "school": "Летово",
+   "title": "Вебинар «Летово» с экспертами по образованию и профориентации",
+   "grades": null,
+   "deadline": "2026-12-03",
+   "action": "Зарегистрироваться на вебинар 3 декабря",
+   "url": "https://t.me/letovonews/3072",
+   "posted": "2026-11-30",
+   "channel": "letovonews",
+   "msg_id": 3072,
+   "subtype": "open_house",
+   "format": "online",
+   "direction": "other",
+   "age_min": null,
+   "age_max": null,
+   "city": "Москва",
+   "start_date": "2026-12-03",
+   "age": null,
+   "group": "this_week",
+   "age_days": 1,
    "age_display": "возраст не указан"
   },
   {
@@ -617,6 +639,28 @@
  ],
  "undated": [
   {
+   "school": "№1535",
+   "title": "Регистрация на диагностический «Срез №2» по математике",
+   "grades": null,
+   "deadline": null,
+   "action": "Записаться на диагностику по математике",
+   "url": "https://t.me/sch1535/972",
+   "posted": "2026-11-30",
+   "channel": "sch1535",
+   "msg_id": 972,
+   "subtype": "other",
+   "format": null,
+   "direction": "STEAM",
+   "age_min": null,
+   "age_max": null,
+   "city": "Москва",
+   "start_date": null,
+   "age": null,
+   "group": "undated",
+   "age_days": 1,
+   "age_display": "возраст не указан"
+  },
+  {
    "school": "Вторая школа",
    "title": "Анонс приёма в лицей на 2027 год",
    "grades": null,
@@ -709,28 +753,6 @@
    "group": "undated",
    "age_days": 4,
    "age_display": "8 класс"
-  },
-  {
-   "school": "№1535",
-   "title": "Открыта регистрация на диагностическое тестирование по математике «Срез №2»",
-   "grades": null,
-   "deadline": null,
-   "action": "Записаться на тестирование «Срез №2» по математике",
-   "url": "https://t.me/openschool_1535/453",
-   "posted": "2026-11-26",
-   "channel": "openschool_1535",
-   "msg_id": 453,
-   "subtype": "other",
-   "format": null,
-   "direction": "STEAM",
-   "age_min": null,
-   "age_max": null,
-   "city": "Москва",
-   "start_date": null,
-   "age": null,
-   "group": "undated",
-   "age_days": 5,
-   "age_display": "возраст не указан"
   },
   {
    "school": "№1449",
