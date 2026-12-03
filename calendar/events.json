@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-03",
  "count_dated": 25,
- "count_undated": 80,
+ "count_undated": 81,
  "dated": [
   {
    "school": "№1329",
@@ -26,24 +26,24 @@
   },
   {
    "school": "Летово",
-   "title": "Вебинар «Летово» с экспертами по образованию и профориентации",
+   "title": "Вебинар об ИИ, профессиях будущего и знакомство с «Летово»",
    "grades": null,
    "deadline": "2026-12-03",
-   "action": "Зарегистрироваться на вебинар 3 декабря",
-   "url": "https://t.me/letovonews/3072",
-   "posted": "2026-11-30",
+   "action": "Подключиться к прямому эфиру в 19:00",
+   "url": "https://t.me/letovonews/3097",
+   "posted": "2026-12-03",
    "channel": "letovonews",
-   "msg_id": 3072,
+   "msg_id": 3097,
    "subtype": "open_house",
    "format": "online",
-   "direction": "other",
+   "direction": "STEAM",
    "age_min": null,
    "age_max": null,
    "city": "Москва",
    "start_date": "2026-12-03",
    "age": null,
    "group": "today",
-   "age_days": 3,
+   "age_days": 0,
    "age_display": "возраст не указан"
   },
   {
@@ -588,6 +588,28 @@
   }
  ],
  "undated": [
+  {
+   "school": "№57",
+   "title": "Приёмная кампания 2027 в 57 школе: видео о поступлении",
+   "grades": null,
+   "deadline": null,
+   "action": "Задать вопрос педагогу через форму",
+   "url": "https://t.me/school57official/8124",
+   "posted": "2026-12-03",
+   "channel": "school57official",
+   "msg_id": 8124,
+   "subtype": "class_admission",
+   "format": "online",
+   "direction": "STEAM",
+   "age_min": null,
+   "age_max": null,
+   "city": "Москва",
+   "start_date": null,
+   "age": null,
+   "group": "undated",
+   "age_days": 0,
+   "age_display": "возраст не указан"
+  },
   {
    "school": "№1535",
    "title": "Как проходят вступительные испытания в лицее",

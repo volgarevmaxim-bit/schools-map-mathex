@@ -1,9 +1,9 @@
 Unified calendar build report — 2026-12-03
 ==================================================
-TG календарь: 22 dated + 66 undated (built 2026-12-03)
+TG календарь: 22 dated + 67 undated (built 2026-12-03)
 Веб unified:  3 dated + 17 undated (built 2026-11-29)
 Слияний:      0 (обогащение TG / склейка дублей)
-ИТОГ:         25 dated + 80 undated
+ИТОГ:         25 dated + 81 undated
 
 Группировка датированных:
   🗓 Сегодня: 1 (Летово)
