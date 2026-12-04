@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-04",
  "count_dated": 24,
- "count_undated": 81,
+ "count_undated": 83,
  "dated": [
   {
    "school": "№1329",
@@ -566,6 +566,50 @@
   }
  ],
  "undated": [
+  {
+   "school": "Летово Кидс",
+   "title": "Открыта запись на дополнительные занятия в «Летово Кидс»",
+   "grades": null,
+   "deadline": null,
+   "action": "Записаться на допзанятия в «Летово Кидс»",
+   "url": "https://t.me/letovo_kids/610",
+   "posted": "2026-12-04",
+   "channel": "letovo_kids",
+   "msg_id": 610,
+   "subtype": "course_club",
+   "format": null,
+   "direction": null,
+   "age_min": null,
+   "age_max": null,
+   "city": "Москва",
+   "start_date": null,
+   "age": null,
+   "group": "undated",
+   "age_days": 0,
+   "age_display": "возраст не указан"
+  },
+  {
+   "school": "ТОР IT SCHOOL",
+   "title": "Приглашение познакомиться со школой TOP IT SCHOOL всей семьёй",
+   "grades": null,
+   "deadline": null,
+   "action": "Записаться на знакомство со школой",
+   "url": "https://t.me/top_it_school/1111",
+   "posted": "2026-12-04",
+   "channel": "top_it_school",
+   "msg_id": 1111,
+   "subtype": "open_house",
+   "format": "offline",
+   "direction": "STEAM",
+   "age_min": null,
+   "age_max": null,
+   "city": null,
+   "start_date": null,
+   "age": null,
+   "group": "undated",
+   "age_days": 0,
+   "age_display": "возраст не указан"
+  },
   {
    "school": "№57",
    "title": "Приёмная кампания 2027 в 57 школе: видео о поступлении",
