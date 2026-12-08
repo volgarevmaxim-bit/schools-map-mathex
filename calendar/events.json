@@ -1,177 +1,8 @@
 {
- "generated": "2026-12-07",
- "count_dated": 20,
- "count_undated": 80,
+ "generated": "2026-12-08",
+ "count_dated": 13,
+ "count_undated": 83,
  "dated": [
-  {
-   "school": "Бауманская инженерная школа №1580",
-   "title": "Регистрация на предпрофессиональный экзамен «Интеллектуальный мегаполис. Потенциал»",
-   "grades": [
-    11,
-    11
-   ],
-   "deadline": "2026-12-07",
-   "action": "Записаться на оба этапа до 7 декабря на im.mcko.ru",
-   "url": "https://t.me/sch1580/14099",
-   "posted": "2026-11-10",
-   "channel": "sch1580",
-   "msg_id": 14099,
-   "subtype": "admission_prep",
-   "format": "mixed",
-   "direction": "STEAM",
-   "age_min": 16,
-   "age_max": 18,
-   "city": "Москва",
-   "start_date": "2027-01-18",
-   "age": null,
-   "group": "today",
-   "age_days": 27,
-   "age_display": "11 класс"
-  },
-  {
-   "school": "Интеллектуал",
-   "title": "Регистрация на предпрофессиональный экзамен «Интеллектуальный мегаполис. Потенциал»",
-   "grades": [
-    11,
-    11
-   ],
-   "deadline": "2026-12-07",
-   "action": "Записаться до 7 декабря на сайте конкурса",
-   "url": "https://t.me/sch_int_official/5715",
-   "posted": "2026-11-10",
-   "channel": "sch_int_official",
-   "msg_id": 5715,
-   "subtype": "admission_prep",
-   "format": "mixed",
-   "direction": "STEAM",
-   "age_min": null,
-   "age_max": null,
-   "city": "Москва",
-   "start_date": "2027-01-18",
-   "age": null,
-   "group": "today",
-   "age_days": 27,
-   "age_display": "11 класс"
-  },
-  {
-   "school": "Курчатовская школа",
-   "title": "Регистрация на предпрофессиональный экзамен «Потенциал»",
-   "grades": [
-    11,
-    11
-   ],
-   "deadline": "2026-12-07",
-   "action": "Зарегистрироваться на оба этапа до 7 декабря",
-   "url": "https://t.me/kurchat/10267",
-   "posted": "2026-11-10",
-   "channel": "kurchat",
-   "msg_id": 10267,
-   "subtype": "admission_prep",
-   "format": "mixed",
-   "direction": "STEAM",
-   "age_min": 16,
-   "age_max": 18,
-   "city": "Москва",
-   "start_date": "2027-01-18",
-   "age": null,
-   "group": "today",
-   "age_days": 27,
-   "age_display": "11 класс"
-  },
-  {
-   "school": "ЛИТ 1533",
-   "title": "Регистрация на предпрофессиональный экзамен «Интеллектуальный мегаполис. Потенциал»",
-   "grades": [
-    11,
-    11
-   ],
-   "deadline": "2026-12-07",
-   "action": "Записаться до 7 декабря на сайте конкурса",
-   "url": "https://t.me/Lit1533/13066",
-   "posted": "2026-11-10",
-   "channel": "Lit1533",
-   "msg_id": 13066,
-   "subtype": "admission_prep",
-   "format": "mixed",
-   "direction": "STEAM",
-   "age_min": null,
-   "age_max": null,
-   "city": "Москва",
-   "start_date": "2027-01-18",
-   "age": null,
-   "group": "today",
-   "age_days": 27,
-   "age_display": "11 класс"
-  },
-  {
-   "school": "Летово",
-   "title": "Фонд Орченко: программа для юных предпринимателей",
-   "grades": null,
-   "deadline": "2026-12-07",
-   "action": "Подать заявку до 7 декабря",
-   "url": "https://t.me/letovonews/3018",
-   "posted": "2026-11-07",
-   "channel": "letovonews",
-   "msg_id": 3018,
-   "subtype": "course_club",
-   "format": null,
-   "direction": "HASS",
-   "age_min": null,
-   "age_max": null,
-   "city": null,
-   "start_date": null,
-   "age": null,
-   "group": "today",
-   "age_days": 30,
-   "age_display": "возраст не указан"
-  },
-  {
-   "school": "№1514",
-   "title": "Регистрация на предпрофессиональный экзамен «Потенциал»",
-   "grades": [
-    11,
-    11
-   ],
-   "deadline": "2026-12-07",
-   "action": "Зарегистрироваться на оба этапа до 7 декабря",
-   "url": "https://t.me/school_1514/8822",
-   "posted": "2026-11-10",
-   "channel": "school_1514",
-   "msg_id": 8822,
-   "subtype": "admission_prep",
-   "format": "mixed",
-   "direction": "STEAM",
-   "age_min": 16,
-   "age_max": 18,
-   "city": "Москва",
-   "start_date": "2027-01-18",
-   "age": null,
-   "group": "today",
-   "age_days": 27,
-   "age_display": "11 класс"
-  },
-  {
-   "school": "№1535",
-   "title": "Регистрация на предпрофессиональный экзамен «Интеллектуальный мегаполис»",
-   "grades": null,
-   "deadline": "2026-12-07",
-   "action": "Записаться до 7 декабря на сайте конкурса",
-   "url": "https://t.me/lyceum1535/12987",
-   "posted": "2026-11-10",
-   "channel": "lyceum1535",
-   "msg_id": 12987,
-   "subtype": "admission_prep",
-   "format": "mixed",
-   "direction": null,
-   "age_min": null,
-   "age_max": null,
-   "city": "Москва",
-   "start_date": "2027-01-18",
-   "age": null,
-   "group": "today",
-   "age_days": 27,
-   "age_display": "возраст не указан"
-  },
   {
    "school": "№1535",
    "title": "Отбор Московской предпрофессиональной олимпиады для 8–11 классов",
@@ -194,7 +25,7 @@
    "start_date": "2026-12-10",
    "age": null,
    "group": "this_week",
-   "age_days": 20,
+   "age_days": 21,
    "age_display": "8–11 классы"
   },
   {
@@ -237,7 +68,7 @@
    "start_date": "2026-12-13",
    "age": null,
    "group": "this_week",
-   "age_days": 8,
+   "age_days": 9,
    "age_display": "возраст не указан"
   },
   {
@@ -262,7 +93,7 @@
    "start_date": "2026-12-13",
    "age": null,
    "group": "this_week",
-   "age_days": 14,
+   "age_days": 15,
    "age_display": "5–7 классы"
   },
   {
@@ -287,7 +118,7 @@
    "start_date": null,
    "age": null,
    "group": "next_week",
-   "age_days": 59,
+   "age_days": 60,
    "age_display": "6–8 классы"
   },
   {
@@ -312,7 +143,7 @@
    "start_date": null,
    "age": null,
    "group": "next_week",
-   "age_days": 12,
+   "age_days": 13,
    "age_display": "дошкольники"
   },
   {
@@ -355,7 +186,7 @@
    "start_date": "2027-01-01",
    "age": null,
    "group": "later",
-   "age_days": 18,
+   "age_days": 19,
    "age_display": "возраст не указан"
   },
   {
@@ -380,7 +211,7 @@
    "start_date": "2027-01-04",
    "age": null,
    "group": "later",
-   "age_days": 2,
+   "age_days": 3,
    "age_display": "1–7 классы"
   },
   {
@@ -402,7 +233,7 @@
    "start_date": null,
    "age": null,
    "group": "later",
-   "age_days": 14,
+   "age_days": 15,
    "age_display": "возраст не указан"
   },
   {
@@ -427,7 +258,7 @@
    "start_date": null,
    "age": null,
    "group": "later",
-   "age_days": 10,
+   "age_days": 11,
    "age_display": "8–11 классы"
   },
   {
@@ -449,7 +280,7 @@
    "start_date": "2027-02-01",
    "age": null,
    "group": "later",
-   "age_days": 24,
+   "age_days": 25,
    "age_display": "возраст не указан"
   },
   {
@@ -471,11 +302,83 @@
    "start_date": null,
    "age": null,
    "group": "later",
-   "age_days": 5,
+   "age_days": 6,
    "age_display": "возраст не указан"
   }
  ],
  "undated": [
+  {
+   "school": "Летово",
+   "title": "Набор в 7–9 классы школы «Летово» на 2027/28 год",
+   "grades": [
+    7,
+    9
+   ],
+   "deadline": null,
+   "action": "Подать заявку в личном кабинете абитуриента",
+   "url": "https://t.me/letovonews/3106",
+   "posted": "2026-12-07",
+   "channel": "letovonews",
+   "msg_id": 3106,
+   "subtype": "class_admission",
+   "format": "offline",
+   "direction": "other",
+   "age_min": null,
+   "age_max": null,
+   "city": "Москва",
+   "start_date": null,
+   "age": null,
+   "group": "undated",
+   "age_days": 1,
+   "age_display": "7–9 классы"
+  },
+  {
+   "school": "Летово Кидс",
+   "title": "Курс по 3D-моделированию для детей 4–7 лет",
+   "grades": [
+    0,
+    1
+   ],
+   "deadline": null,
+   "action": "Записаться на курс на сайте или по телефону",
+   "url": "https://t.me/letovo_kids/615",
+   "posted": "2026-12-07",
+   "channel": "letovo_kids",
+   "msg_id": 615,
+   "subtype": "course_club",
+   "format": "offline",
+   "direction": "STEAM",
+   "age_min": 4,
+   "age_max": 7,
+   "city": "Москва",
+   "start_date": null,
+   "age": "4–7 лет",
+   "group": "undated",
+   "age_days": 1,
+   "age_display": "0–1 классы"
+  },
+  {
+   "school": "№1535",
+   "title": "Курсы, подготовка и пробные тестирования в Открытой школе",
+   "grades": null,
+   "deadline": null,
+   "action": "Узнать о курсах и пробных тестированиях",
+   "url": "https://t.me/sch1535/975",
+   "posted": "2026-12-07",
+   "channel": "sch1535",
+   "msg_id": 975,
+   "subtype": "admission_prep",
+   "format": null,
+   "direction": null,
+   "age_min": null,
+   "age_max": null,
+   "city": "Москва",
+   "start_date": null,
+   "age": null,
+   "group": "undated",
+   "age_days": 1,
+   "age_display": "возраст не указан"
+  },
   {
    "school": "Гимназия №1543",
    "title": "Допнабор в 7 классы гимназии №1543 и интенсив для шестиклассников",
@@ -498,7 +401,7 @@
    "start_date": null,
    "age": null,
    "group": "undated",
-   "age_days": 2,
+   "age_days": 3,
    "age_display": "6–7 классы"
   },
   {
@@ -520,7 +423,7 @@
    "start_date": null,
    "age": null,
    "group": "undated",
-   "age_days": 3,
+   "age_days": 4,
    "age_display": "возраст не указан"
   },
   {
@@ -542,7 +445,7 @@
    "start_date": null,
    "age": null,
    "group": "undated",
-   "age_days": 3,
+   "age_days": 4,
    "age_display": "возраст не указан"
   },
   {
@@ -564,7 +467,7 @@
    "start_date": null,
    "age": null,
    "group": "undated",
-   "age_days": 4,
+   "age_days": 5,
    "age_display": "возраст не указан"
   },
   {
@@ -606,7 +509,7 @@
    "start_date": null,
    "age": null,
    "group": "undated",
-   "age_days": 5,
+   "age_days": 6,
    "age_display": "возраст не указан"
   },
   {
@@ -651,7 +554,7 @@
    "start_date": null,
    "age": null,
    "group": "undated",
-   "age_days": 6,
+   "age_days": 7,
    "age_display": "4 класс"
   },
   {
@@ -673,7 +576,7 @@
    "start_date": null,
    "age": null,
    "group": "undated",
-   "age_days": 7,
+   "age_days": 8,
    "age_display": "возраст не указан"
   },
   {
@@ -695,7 +598,7 @@
    "start_date": null,
    "age": null,
    "group": "undated",
-   "age_days": 10,
+   "age_days": 11,
    "age_display": "возраст не указан"
   },
   {
@@ -717,7 +620,7 @@
    "start_date": null,
    "age": null,
    "group": "undated",
-   "age_days": 10,
+   "age_days": 11,
    "age_display": "возраст не указан"
   },
   {
@@ -742,7 +645,7 @@
    "start_date": null,
    "age": null,
    "group": "undated",
-   "age_days": 10,
+   "age_days": 11,
    "age_display": "1–4 классы"
   },
   {
@@ -767,7 +670,7 @@
    "start_date": null,
    "age": null,
    "group": "undated",
-   "age_days": 10,
+   "age_days": 11,
    "age_display": "8 класс"
   },
   {
@@ -812,7 +715,7 @@
    "start_date": "2026-12-01",
    "age": null,
    "group": "undated",
-   "age_days": 12,
+   "age_days": 13,
    "age_display": "4–7 классы"
   },
   {
@@ -834,7 +737,7 @@
    "start_date": null,
    "age": null,
    "group": "undated",
-   "age_days": 12,
+   "age_days": 13,
    "age_display": "возраст не указан"
   },
   {
@@ -856,7 +759,7 @@
    "start_date": null,
    "age": null,
    "group": "undated",
-   "age_days": 12,
+   "age_days": 13,
    "age_display": "возраст не указан"
   },
   {
@@ -898,7 +801,7 @@
    "start_date": null,
    "age": null,
    "group": "undated",
-   "age_days": 16,
+   "age_days": 17,
    "age_display": "возраст не указан"
   },
   {
@@ -923,7 +826,7 @@
    "start_date": "2026-12-01",
    "age": null,
    "group": "undated",
-   "age_days": 17,
+   "age_days": 18,
    "age_display": "10–11 классы"
   },
   {
@@ -948,7 +851,7 @@
    "start_date": "2026-11-29",
    "age": null,
    "group": "undated",
-   "age_days": 17,
+   "age_days": 18,
    "age_display": "4–7 классы"
   },
   {
@@ -973,7 +876,7 @@
    "start_date": null,
    "age": null,
    "group": "undated",
-   "age_days": 17,
+   "age_days": 18,
    "age_display": "6–7 классы"
   },
   {
@@ -998,7 +901,7 @@
    "start_date": null,
    "age": null,
    "group": "undated",
-   "age_days": 17,
+   "age_days": 18,
    "age_display": "4–7 классы"
   },
   {
@@ -1023,7 +926,7 @@
    "start_date": null,
    "age": null,
    "group": "undated",
-   "age_days": 18,
+   "age_days": 19,
    "age_display": "7–11 классы"
   },
   {
@@ -1048,7 +951,7 @@
    "start_date": null,
    "age": null,
    "group": "undated",
-   "age_days": 18,
+   "age_days": 19,
    "age_display": "7–10 классы"
   },
   {
@@ -1073,7 +976,7 @@
    "start_date": "2026-11-29",
    "age": null,
    "group": "undated",
-   "age_days": 19,
+   "age_days": 20,
    "age_display": "7–11 классы"
   },
   {
@@ -1098,7 +1001,7 @@
    "start_date": null,
    "age": null,
    "group": "undated",
-   "age_days": 20,
+   "age_days": 21,
    "age_display": "10 класс"
   },
   {
@@ -1123,7 +1026,7 @@
    "start_date": null,
    "age": null,
    "group": "undated",
-   "age_days": 20,
+   "age_days": 21,
    "age_display": "6–9 классы"
   },
   {
@@ -1148,7 +1051,7 @@
    "start_date": "2026-11-25",
    "age": null,
    "group": "undated",
-   "age_days": 21,
+   "age_days": 22,
    "age_display": "7–11 классы"
   },
   {
@@ -1173,7 +1076,7 @@
    "start_date": null,
    "age": null,
    "group": "undated",
-   "age_days": 21,
+   "age_days": 22,
    "age_display": "4–6 классы"
   },
   {
@@ -1195,7 +1098,7 @@
    "start_date": null,
    "age": "7–13 лет",
    "group": "undated",
-   "age_days": 23,
+   "age_days": 24,
    "age_display": "7–13 лет"
   },
   {
@@ -1220,7 +1123,7 @@
    "start_date": null,
    "age": "2–3 лет",
    "group": "undated",
-   "age_days": 24,
+   "age_days": 25,
    "age_display": "дошкольники"
   },
   {
@@ -1245,7 +1148,7 @@
    "start_date": null,
    "age": null,
    "group": "undated",
-   "age_days": 24,
+   "age_days": 25,
    "age_display": "7–11 классы"
   },
   {
@@ -1270,7 +1173,7 @@
    "start_date": null,
    "age": null,
    "group": "undated",
-   "age_days": 24,
+   "age_days": 25,
    "age_display": "7–11 классы"
   },
   {
@@ -1295,7 +1198,7 @@
    "start_date": null,
    "age": null,
    "group": "undated",
-   "age_days": 24,
+   "age_days": 25,
    "age_display": "1–4 классы"
   },
   {
@@ -1357,7 +1260,7 @@
    "start_date": null,
    "age": null,
    "group": "undated",
-   "age_days": 25,
+   "age_days": 26,
    "age_display": "возраст не указан"
   },
   {
@@ -1382,7 +1285,7 @@
    "start_date": null,
    "age": null,
    "group": "undated",
-   "age_days": 25,
+   "age_days": 26,
    "age_display": "дошкольники"
   },
   {
@@ -1404,7 +1307,7 @@
    "start_date": null,
    "age": null,
    "group": "undated",
-   "age_days": 26,
+   "age_days": 27,
    "age_display": "возраст не указан"
   },
   {
@@ -1426,7 +1329,7 @@
    "start_date": null,
    "age": null,
    "group": "undated",
-   "age_days": 26,
+   "age_days": 27,
    "age_display": "возраст не указан"
   },
   {
@@ -1451,7 +1354,7 @@
    "start_date": null,
    "age": null,
    "group": "undated",
-   "age_days": 26,
+   "age_days": 27,
    "age_display": "дошкольники"
   },
   {
@@ -1476,7 +1379,7 @@
    "start_date": null,
    "age": "5–6 лет",
    "group": "undated",
-   "age_days": 26,
+   "age_days": 27,
    "age_display": "дошкольники"
   },
   {
@@ -1498,7 +1401,7 @@
    "start_date": "2026-11-15",
    "age": null,
    "group": "undated",
-   "age_days": 26,
+   "age_days": 27,
    "age_display": "возраст не указан"
   },
   {
@@ -1520,7 +1423,7 @@
    "start_date": null,
    "age": null,
    "group": "undated",
-   "age_days": 26,
+   "age_days": 27,
    "age_display": "возраст не указан"
   },
   {
@@ -1542,7 +1445,7 @@
    "start_date": null,
    "age": null,
    "group": "undated",
-   "age_days": 26,
+   "age_days": 27,
    "age_display": "возраст не указан"
   },
   {
@@ -1567,7 +1470,7 @@
    "start_date": "2026-12-06",
    "age": null,
    "group": "undated",
-   "age_days": 27,
+   "age_days": 28,
    "age_display": "4–5 классы"
   },
   {
@@ -1592,7 +1495,7 @@
    "start_date": null,
    "age": null,
    "group": "undated",
-   "age_days": 28,
+   "age_days": 29,
    "age_display": "9 класс"
   },
   {
@@ -1617,7 +1520,7 @@
    "start_date": "2026-11-14",
    "age": null,
    "group": "undated",
-   "age_days": 28,
+   "age_days": 29,
    "age_display": "7–11 классы"
   },
   {
@@ -1642,7 +1545,7 @@
    "start_date": "2026-11-14",
    "age": null,
    "group": "undated",
-   "age_days": 29,
+   "age_days": 30,
    "age_display": "11 класс"
   },
   {
@@ -1664,7 +1567,7 @@
    "start_date": "2026-12-05",
    "age": null,
    "group": "undated",
-   "age_days": 30,
+   "age_days": 31,
    "age_display": "возраст не указан"
   },
   {
@@ -1686,7 +1589,7 @@
    "start_date": null,
    "age": null,
    "group": "undated",
-   "age_days": 31,
+   "age_days": 32,
    "age_display": "возраст не указан"
   },
   {
@@ -1711,7 +1614,7 @@
    "start_date": "2026-11-15",
    "age": null,
    "group": "undated",
-   "age_days": 32,
+   "age_days": 33,
    "age_display": "4 класс"
   },
   {
@@ -1733,7 +1636,7 @@
    "start_date": null,
    "age": null,
    "group": "undated",
-   "age_days": 32,
+   "age_days": 33,
    "age_display": "возраст не указан"
   },
   {
@@ -1758,7 +1661,7 @@
    "start_date": null,
    "age": null,
    "group": "undated",
-   "age_days": 34,
+   "age_days": 35,
    "age_display": "9 класс"
   },
   {
@@ -1783,7 +1686,7 @@
    "start_date": null,
    "age": null,
    "group": "undated",
-   "age_days": 34,
+   "age_days": 35,
    "age_display": "3–6 классы"
   },
   {
@@ -1825,7 +1728,7 @@
    "start_date": "2026-11-16",
    "age": null,
    "group": "undated",
-   "age_days": 35,
+   "age_days": 36,
    "age_display": "возраст не указан"
   },
   {
@@ -1850,7 +1753,7 @@
    "start_date": null,
    "age": null,
    "group": "undated",
-   "age_days": 35,
+   "age_days": 36,
    "age_display": "дошкольники"
   },
   {
@@ -1872,7 +1775,7 @@
    "start_date": null,
    "age": null,
    "group": "undated",
-   "age_days": 37,
+   "age_days": 38,
    "age_display": "возраст не указан"
   },
   {
@@ -1897,7 +1800,7 @@
    "start_date": null,
    "age": null,
    "group": "undated",
-   "age_days": 38,
+   "age_days": 39,
    "age_display": "7–11 классы"
   },
   {
@@ -1922,7 +1825,7 @@
    "start_date": "2026-11-05",
    "age": null,
    "group": "undated",
-   "age_days": 39,
+   "age_days": 40,
    "age_display": "8–11 классы"
   },
   {
@@ -1947,7 +1850,7 @@
    "start_date": null,
    "age": null,
    "group": "undated",
-   "age_days": 39,
+   "age_days": 40,
    "age_display": "9 класс"
   },
   {
@@ -1972,7 +1875,7 @@
    "start_date": null,
    "age": null,
    "group": "undated",
-   "age_days": 40,
+   "age_days": 41,
    "age_display": "9 класс"
   },
   {
@@ -1994,7 +1897,7 @@
    "start_date": null,
    "age": null,
    "group": "undated",
-   "age_days": 40,
+   "age_days": 41,
    "age_display": "возраст не указан"
   },
   {
@@ -2019,7 +1922,7 @@
    "start_date": "2026-11-08",
    "age": null,
    "group": "undated",
-   "age_days": 40,
+   "age_days": 41,
    "age_display": "4–7 классы"
   },
   {
@@ -2044,7 +1947,7 @@
    "start_date": null,
    "age": null,
    "group": "undated",
-   "age_days": 41,
+   "age_days": 42,
    "age_display": "9 класс"
   },
   {
@@ -2066,7 +1969,7 @@
    "start_date": "2026-12-05",
    "age": null,
    "group": "undated",
-   "age_days": 41,
+   "age_days": 42,
    "age_display": "возраст не указан"
   },
   {
@@ -2091,7 +1994,7 @@
    "start_date": null,
    "age": null,
    "group": "undated",
-   "age_days": 42,
+   "age_days": 43,
    "age_display": "9 класс"
   },
   {
@@ -2116,7 +2019,7 @@
    "start_date": null,
    "age": "6–7 лет",
    "group": "undated",
-   "age_days": 42,
+   "age_days": 43,
    "age_display": "дошкольники"
   },
   {
@@ -2141,7 +2044,7 @@
    "start_date": null,
    "age": null,
    "group": "undated",
-   "age_days": 42,
+   "age_days": 43,
    "age_display": "7 класс"
   },
   {
@@ -2166,7 +2069,7 @@
    "start_date": null,
    "age": null,
    "group": "undated",
-   "age_days": 42,
+   "age_days": 43,
    "age_display": "5–8 классы"
   },
   {
@@ -2191,7 +2094,7 @@
    "start_date": "2026-10-27",
    "age": null,
    "group": "undated",
-   "age_days": 43,
+   "age_days": 44,
    "age_display": "7–11 классы"
   },
   {
