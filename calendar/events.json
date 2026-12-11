@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-11",
- "count_dated": 13,
- "count_undated": 81,
+ "count_dated": 15,
+ "count_undated": 82,
  "dated": [
   {
    "school": "№109",
@@ -92,6 +92,28 @@
    "group": "this_week",
    "age_days": 18,
    "age_display": "5–7 классы"
+  },
+  {
+   "school": "Хорошкола",
+   "title": "Неделя открытых занятий в кружках и секциях ЦДО",
+   "grades": null,
+   "deadline": "2026-12-14",
+   "action": "Зарегистрироваться на открытые занятия",
+   "url": "https://t.me/horoschool/11982",
+   "posted": "2026-12-10",
+   "channel": "horoschool",
+   "msg_id": 11982,
+   "subtype": "open_house",
+   "format": "offline",
+   "direction": "other",
+   "age_min": null,
+   "age_max": null,
+   "city": "Москва",
+   "start_date": "2026-12-14",
+   "age": null,
+   "group": "this_week",
+   "age_days": 1,
+   "age_display": "возраст не указан"
   },
   {
    "school": "Летово",
@@ -281,6 +303,31 @@
    "age_display": "возраст не указан"
   },
   {
+   "school": "Интеллектуал",
+   "title": "Приём в 5, 7 и 10 классы 2027: дни открытых дверей в Zoom",
+   "grades": [
+    5,
+    10
+   ],
+   "deadline": "2027-02-01",
+   "action": "Записаться на день открытых дверей (с 19.01)",
+   "url": "https://t.me/sch_int_official/5842",
+   "posted": "2026-12-11",
+   "channel": "sch_int_official",
+   "msg_id": 5842,
+   "subtype": "open_house",
+   "format": "online",
+   "direction": null,
+   "age_min": 11,
+   "age_max": 16,
+   "city": "Москва",
+   "start_date": null,
+   "age": null,
+   "group": "later",
+   "age_days": 0,
+   "age_display": "5–10 классы"
+  },
+  {
    "school": "Школа «Интеграция XXI век»",
    "title": "День открытых дверей 24 апреля в Доме музыки",
    "grades": null,
@@ -304,6 +351,56 @@
   }
  ],
  "undated": [
+  {
+   "school": "№1514",
+   "title": "Добор на интенсив по русскому языку для 4 класса",
+   "grades": [
+    4,
+    4
+   ],
+   "deadline": null,
+   "action": "Записаться на интенсив по русскому языку",
+   "url": "https://t.me/school_1514/9307",
+   "posted": "2026-12-11",
+   "channel": "school_1514",
+   "msg_id": 9307,
+   "subtype": "admission_prep",
+   "format": "offline",
+   "direction": "HASS",
+   "age_min": 10,
+   "age_max": 10,
+   "city": "Москва",
+   "start_date": null,
+   "age": null,
+   "group": "undated",
+   "age_days": 0,
+   "age_display": "4 класс"
+  },
+  {
+   "school": "Летово",
+   "title": "Открыт набор в школу «Летово» на 2027/28 год",
+   "grades": [
+    7,
+    9
+   ],
+   "deadline": null,
+   "action": "Подать заявку на поступление в «Летово»",
+   "url": "https://t.me/letovonews/3165",
+   "posted": "2026-12-10",
+   "channel": "letovonews",
+   "msg_id": 3165,
+   "subtype": "class_admission",
+   "format": "offline",
+   "direction": null,
+   "age_min": null,
+   "age_max": null,
+   "city": "Москва",
+   "start_date": null,
+   "age": null,
+   "group": "undated",
+   "age_days": 1,
+   "age_display": "7–9 классы"
+  },
   {
    "school": "ТОР IT SCHOOL",
    "title": "TOP IT SCHOOL: полный день с академической базой",
@@ -400,31 +497,6 @@
    "group": "undated",
    "age_days": 3,
    "age_display": "7–10 классы"
-  },
-  {
-   "school": "Летово",
-   "title": "Набор в 7–9 классы школы «Летово» на 2027/28 год",
-   "grades": [
-    7,
-    9
-   ],
-   "deadline": null,
-   "action": "Подать заявку в личном кабинете абитуриента",
-   "url": "https://t.me/letovonews/3106",
-   "posted": "2026-12-07",
-   "channel": "letovonews",
-   "msg_id": 3106,
-   "subtype": "class_admission",
-   "format": "offline",
-   "direction": "other",
-   "age_min": null,
-   "age_max": null,
-   "city": "Москва",
-   "start_date": null,
-   "age": null,
-   "group": "undated",
-   "age_days": 4,
-   "age_display": "7–9 классы"
   },
   {
    "school": "Летово Кидс",
