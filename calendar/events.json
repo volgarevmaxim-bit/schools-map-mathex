@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-13",
- "count_dated": 14,
- "count_undated": 78,
+ "count_dated": 15,
+ "count_undated": 79,
  "dated": [
   {
    "school": "№109",
@@ -94,6 +94,28 @@
    "age": null,
    "group": "tomorrow",
    "age_days": 3,
+   "age_display": "возраст не указан"
+  },
+  {
+   "school": "Школа «Интеграция XXI век»",
+   "title": "Открытый урок по фигурному катанию в ЛК «Янтарь»",
+   "grades": null,
+   "deadline": "2026-12-17",
+   "action": "Прийти 17 декабря к 17:00, пообщаться с тренером",
+   "url": "https://t.me/integration21/7138",
+   "posted": "2026-12-12",
+   "channel": "integration21",
+   "msg_id": 7138,
+   "subtype": "open_house",
+   "format": "offline",
+   "direction": "other",
+   "age_min": null,
+   "age_max": null,
+   "city": "Москва",
+   "start_date": null,
+   "age": null,
+   "group": "this_week",
+   "age_days": 1,
    "age_display": "возраст не указан"
   },
   {
@@ -332,6 +354,28 @@
   }
  ],
  "undated": [
+  {
+   "school": "Бауманская инженерная школа №1580",
+   "title": "Как поступить в Бауманскую инженерную школу № 1580: карточки",
+   "grades": null,
+   "deadline": null,
+   "action": "Изучить условия и этапы поступления",
+   "url": "https://t.me/sch1580/14480",
+   "posted": "2026-12-12",
+   "channel": "sch1580",
+   "msg_id": 14480,
+   "subtype": "class_admission",
+   "format": null,
+   "direction": "STEAM",
+   "age_min": null,
+   "age_max": null,
+   "city": "Москва",
+   "start_date": null,
+   "age": null,
+   "group": "undated",
+   "age_days": 1,
+   "age_display": "возраст не указан"
+  },
   {
    "school": "Гимназия №1543",
    "title": "«Код будущего»: бесплатные уроки по ИИ и программированию для 2–11 классов",
