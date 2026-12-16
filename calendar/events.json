@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-16",
- "count_dated": 15,
- "count_undated": 85,
+ "count_dated": 16,
+ "count_undated": 86,
  "dated": [
   {
    "school": "Школа «Интеграция XXI век»",
@@ -116,6 +116,31 @@
    "web_event_id": 14723,
    "age_display": "возраст не указан",
    "group": "this_week"
+  },
+  {
+   "school": "№1535",
+   "title": "Запись на экспресс-курсы для 6–9 классов до 31.12",
+   "grades": [
+    6,
+    9
+   ],
+   "deadline": "2026-12-31",
+   "action": "Записать ребёнка на экспресс-курсы до 31.12",
+   "url": "https://t.me/openschool_1535/458",
+   "posted": "2026-12-16",
+   "channel": "openschool_1535",
+   "msg_id": 458,
+   "subtype": "course_club",
+   "format": "offline",
+   "direction": "other",
+   "age_min": 12,
+   "age_max": 15,
+   "city": "Москва",
+   "start_date": "2027-01-11",
+   "age": null,
+   "group": "later",
+   "age_days": 0,
+   "age_display": "6–9 классы"
   },
   {
    "school": "№1535",
@@ -235,28 +260,28 @@
   },
   {
    "school": "№1535",
-   "title": "Конкурс проектных работ на иностранных языках Lingua+ для 8–11 классов",
+   "title": "Конкурс проектов на иностранных языках LINGUA+ для 7–11 классов",
    "grades": [
-    8,
+    7,
     11
    ],
    "deadline": "2027-01-31",
-   "action": "Подать работу на конкурс до 31 января",
-   "url": "https://t.me/lyceum1535/13088",
-   "posted": "2026-11-27",
+   "action": "Подать работу до 31 января 2027",
+   "url": "https://t.me/lyceum1535/13303",
+   "posted": "2026-12-16",
    "channel": "lyceum1535",
-   "msg_id": 13088,
+   "msg_id": 13303,
    "subtype": "other",
-   "format": "offline",
+   "format": "mixed",
    "direction": "HASS",
-   "age_min": 14,
+   "age_min": 12,
    "age_max": 17,
    "city": "Москва",
    "start_date": null,
    "age": null,
    "group": "later",
-   "age_days": 19,
-   "age_display": "8–11 классы"
+   "age_days": 0,
+   "age_display": "7–11 классы"
   },
   {
    "school": "Вторая школа",
@@ -351,6 +376,31 @@
   }
  ],
  "undated": [
+  {
+   "school": "№57",
+   "title": "Приёмная кампания 2027: набор в Математический класс 7 «М»",
+   "grades": [
+    7,
+    7
+   ],
+   "deadline": null,
+   "action": "Узнать условия набора в 7 «М» класс",
+   "url": "https://t.me/school57official/8216",
+   "posted": "2026-12-16",
+   "channel": "school57official",
+   "msg_id": 8216,
+   "subtype": "class_admission",
+   "format": null,
+   "direction": "STEAM",
+   "age_min": 13,
+   "age_max": 13,
+   "city": "Москва",
+   "start_date": null,
+   "age": null,
+   "group": "undated",
+   "age_days": 0,
+   "age_display": "7 класс"
+  },
   {
    "school": "ТОР IT SCHOOL",
    "title": "Онлайн-обучение в TOP IT SCHOOL: условия и подход",
