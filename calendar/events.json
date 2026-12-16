@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-16",
- "count_dated": 13,
- "count_undated": 84,
+ "count_dated": 15,
+ "count_undated": 85,
  "dated": [
   {
    "school": "Школа «Интеграция XXI век»",
@@ -209,6 +209,31 @@
    "age_display": "возраст не указан"
   },
   {
+   "school": "Летово",
+   "title": "День открытых дверей «Летово» 31 января для 6–8 классов",
+   "grades": [
+    6,
+    8
+   ],
+   "deadline": "2027-01-31",
+   "action": "Записаться в личном кабинете абитуриента",
+   "url": "https://t.me/letovonews/3172",
+   "posted": "2026-12-15",
+   "channel": "letovonews",
+   "msg_id": 3172,
+   "subtype": "open_house",
+   "format": "offline",
+   "direction": null,
+   "age_min": 12,
+   "age_max": 14,
+   "city": "Москва",
+   "start_date": null,
+   "age": null,
+   "group": "later",
+   "age_days": 1,
+   "age_display": "6–8 классы"
+  },
+  {
    "school": "№1535",
    "title": "Конкурс проектных работ на иностранных языках Lingua+ для 8–11 классов",
    "grades": [
@@ -301,6 +326,28 @@
    "group": "later",
    "age_days": 14,
    "age_display": "возраст не указан"
+  },
+  {
+   "school": "№1535",
+   "title": "Сроки публикации рекомендаций к зачислению: 15 и 21 мая",
+   "grades": null,
+   "deadline": "2027-05-15",
+   "action": "Следить за рекомендацией к зачислению до 15 мая",
+   "url": "https://t.me/sch1535/984",
+   "posted": "2026-12-16",
+   "channel": "sch1535",
+   "msg_id": 984,
+   "subtype": "class_admission",
+   "format": null,
+   "direction": null,
+   "age_min": null,
+   "age_max": null,
+   "city": "Москва",
+   "start_date": null,
+   "age": null,
+   "group": "later",
+   "age_days": 0,
+   "age_display": "возраст не указан"
   }
  ],
  "undated": [
@@ -325,6 +372,31 @@
    "group": "undated",
    "age_days": 1,
    "age_display": "возраст не указан"
+  },
+  {
+   "school": "Хорошкола",
+   "title": "Экскурсия по детскому саду Хорошколы для соседей",
+   "grades": [
+    0,
+    0
+   ],
+   "deadline": null,
+   "action": "Записаться на экскурсию в детский сад",
+   "url": "https://t.me/horoschool/12029",
+   "posted": "2026-12-15",
+   "channel": "horoschool",
+   "msg_id": 12029,
+   "subtype": "open_house",
+   "format": "offline",
+   "direction": "other",
+   "age_min": null,
+   "age_max": null,
+   "city": "Москва",
+   "start_date": null,
+   "age": null,
+   "group": "undated",
+   "age_days": 1,
+   "age_display": "дошкольники"
   },
   {
    "school": "№1535",
