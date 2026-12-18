@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-18",
  "count_dated": 18,
- "count_undated": 83,
+ "count_undated": 85,
  "dated": [
   {
    "school": "№2123 им. М. Эрнандеса",
@@ -429,6 +429,50 @@
   }
  ],
  "undated": [
+  {
+   "school": "№1535",
+   "title": "Показ работ вступительных испытаний: правила и формат",
+   "grades": null,
+   "deadline": null,
+   "action": "Изучить порядок показа работ с абитуриентом",
+   "url": "https://t.me/sch1535/988",
+   "posted": "2026-12-18",
+   "channel": "sch1535",
+   "msg_id": 988,
+   "subtype": "class_admission",
+   "format": "mixed",
+   "direction": null,
+   "age_min": null,
+   "age_max": null,
+   "city": "Москва",
+   "start_date": null,
+   "age": null,
+   "group": "undated",
+   "age_days": 0,
+   "age_display": "возраст не указан"
+  },
+  {
+   "school": "№57",
+   "title": "Приёмная кампания 2027: ответы на вопросы о поступлении",
+   "grades": null,
+   "deadline": null,
+   "action": "Задать вопрос о поступлении в 57 школу",
+   "url": "https://t.me/school57official/8227",
+   "posted": "2026-12-18",
+   "channel": "school57official",
+   "msg_id": 8227,
+   "subtype": "admission_prep",
+   "format": "online",
+   "direction": "STEAM",
+   "age_min": null,
+   "age_max": null,
+   "city": "Москва",
+   "start_date": null,
+   "age": null,
+   "group": "undated",
+   "age_days": 0,
+   "age_display": "возраст не указан"
+  },
   {
    "school": "Летово",
    "title": "«Летово Игра» — образовательные игры для ребят 10–17 лет",
