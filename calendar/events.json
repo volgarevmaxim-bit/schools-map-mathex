@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-19",
  "count_dated": 16,
- "count_undated": 85,
+ "count_undated": 87,
  "dated": [
   {
    "school": "№2123 им. М. Эрнандеса",
@@ -379,6 +379,50 @@
   }
  ],
  "undated": [
+  {
+   "school": "№1535",
+   "title": "Правила при пропуске вступительного испытания",
+   "grades": null,
+   "deadline": null,
+   "action": "Уточнить порядок переноса испытания",
+   "url": "https://t.me/sch1535/989",
+   "posted": "2026-12-19",
+   "channel": "sch1535",
+   "msg_id": 989,
+   "subtype": "class_admission",
+   "format": "offline",
+   "direction": null,
+   "age_min": null,
+   "age_max": null,
+   "city": "Москва",
+   "start_date": null,
+   "age": null,
+   "group": "undated",
+   "age_days": 0,
+   "age_display": "возраст не указан"
+  },
+  {
+   "school": "№1535",
+   "title": "Справка после сданного испытания не принимается",
+   "grades": null,
+   "deadline": null,
+   "action": null,
+   "url": "https://t.me/sch1535/990",
+   "posted": "2026-12-19",
+   "channel": "sch1535",
+   "msg_id": 990,
+   "subtype": "class_admission",
+   "format": "offline",
+   "direction": null,
+   "age_min": null,
+   "age_max": null,
+   "city": "Москва",
+   "start_date": null,
+   "age": null,
+   "group": "undated",
+   "age_days": 0,
+   "age_display": "возраст не указан"
+  },
   {
    "school": "№1535",
    "title": "Показ работ вступительных испытаний: правила и формат",
