@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-20",
  "count_dated": 15,
- "count_undated": 85,
+ "count_undated": 86,
  "dated": [
   {
    "school": "ТОР IT SCHOOL",
@@ -358,6 +358,31 @@
   }
  ],
  "undated": [
+  {
+   "school": "№57",
+   "title": "Приёмная кампания 2027: набор в Гуманитарный 8Г класс",
+   "grades": [
+    8,
+    8
+   ],
+   "deadline": null,
+   "action": "Смотреть видео о наборе в 8Г класс",
+   "url": "https://t.me/school57official/8228",
+   "posted": "2026-12-20",
+   "channel": "school57official",
+   "msg_id": 8228,
+   "subtype": "class_admission",
+   "format": "offline",
+   "direction": "HASS",
+   "age_min": 14,
+   "age_max": 15,
+   "city": "Москва",
+   "start_date": null,
+   "age": null,
+   "group": "undated",
+   "age_days": 0,
+   "age_display": "8 класс"
+  },
   {
    "school": "№1535",
    "title": "Правила при пропуске вступительного испытания",
@@ -734,10 +759,7 @@
   {
    "school": "№57",
    "title": "Приёмная кампания 2027: видео о МатЭк-классах",
-   "grades": [
-    8,
-    8
-   ],
+   "grades": null,
    "deadline": null,
    "action": "Задать вопрос спикеру о МатЭк-классах",
    "url": "https://t.me/school57official/8189",
@@ -754,7 +776,7 @@
    "age": null,
    "group": "undated",
    "age_days": 9,
-   "age_display": "8 класс"
+   "age_display": "возраст не указан"
   },
   {
    "school": "№1517",
