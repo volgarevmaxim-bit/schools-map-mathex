@@ -1,9 +1,9 @@
-Unified calendar build report — 2026-12-20
+Unified calendar build report — 2026-12-21
 ==================================================
-TG календарь: 14 dated + 70 undated (built 2026-12-20)
+TG календарь: 14 dated + 71 undated (built 2026-12-21)
 Веб unified:  1 dated + 19 undated (built 2026-12-20)
 Слияний:      0 (обогащение TG / склейка дублей)
-ИТОГ:         15 dated + 86 undated
+ИТОГ:         15 dated + 87 undated
 
 Группировка датированных:
   🗓 Сегодня: 0
